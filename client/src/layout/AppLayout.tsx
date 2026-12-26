@@ -1,9 +1,9 @@
 import { Suspense } from "react"
 
-function Layout() {
+function AppLayout() {
   return (
     <Suspense>first</Suspense>
   )
 }
 
-export default Layout
+export default AppLayout
