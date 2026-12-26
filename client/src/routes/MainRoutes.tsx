@@ -1,5 +1,5 @@
 import { lazy } from "react";
-import { Routes } from "react-router-dom";
+import { Route, Routes } from "react-router-dom";
 
 const HomePage = lazy(() => import("../pages/Home"));
 const AuthPage = lazy(() => import("../pages/Auth"));
@@ -15,9 +15,11 @@ const UserOrderPage = lazy(() => import("../pages/UserOrder"));
 
 function MainRoutes() {
   const user = false;
-  return <Routes>
-    
-  </Routes>;
+  return (
+    <Routes>
+      <Route path={"/"} element={<HomePage />} />
+    </Routes>
+  );
 }
 
 export default MainRoutes;
