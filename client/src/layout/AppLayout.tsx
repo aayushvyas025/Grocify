@@ -1,8 +1,17 @@
 import { Suspense } from "react"
+import { Outlet } from "react-router-dom"
 
 function AppLayout() {
   return (
-    <Suspense>first</Suspense>
+    <Suspense>
+      {/* Banner */} 
+      {/* Navbar */}
+      <main className="min-h-screen">
+        <Outlet />
+      </main>
+      {/* footer */}
+      {/* Cart Sidebar */}
+    </Suspense>
   )
 }
 

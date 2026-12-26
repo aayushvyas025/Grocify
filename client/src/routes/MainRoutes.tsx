@@ -26,7 +26,7 @@ function MainRoutes() {
         <Route path="/product/:id" element={<ProductPage />} />
         <Route path="/search" element={<SearchOrderResultPage />} />
         <Route path="/deals" element={<FlashDealsPage />} />
-        {/* <Route
+        <Route
           path="/user"
           element={
             user ? (
@@ -40,7 +40,7 @@ function MainRoutes() {
           <Route path="order" element={<UserOrderPage />} />
           <Route path="order/:id" element={<OrderTrackingPage />} />
           <Route path="delivery-details" element={<DeliveryDetailsPage />} />
-        </Route> */}
+        </Route>
       </Route>
       <Route path="*" element={<NotFoundPage />} />
     </Routes>
