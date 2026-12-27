@@ -1,6 +1,7 @@
 import React, { useState } from "react";
+import type { AuthFormData, AuthState } from "@/types/pages/authPage.type";
 import { useSearchParams } from "react-router-dom";
-import type { AuthFormData, AuthState } from "../../types/pages/authPage.type";
+
 
 
 function AuthForm() {
