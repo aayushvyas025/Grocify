@@ -2,7 +2,7 @@ import { Suspense } from "react"
 
 function AllProducts() {
   return (
-    <Suspense>first</Suspense>
+    <Suspense>All Products Page</Suspense>
   )
 }
 

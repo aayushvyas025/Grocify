@@ -2,7 +2,7 @@ import { Suspense } from "react"
 
 function FlashDeals() {
   return (
-    <Suspense>first</Suspense>
+    <Suspense>Flash Deals Page</Suspense>
   )
 }
 

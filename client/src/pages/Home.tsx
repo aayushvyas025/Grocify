@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 
 function Home() {
-  return <Suspense>first</Suspense>;
+  return <Suspense>Home Page</Suspense>;
 }
 
 export default Home;

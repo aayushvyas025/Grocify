@@ -2,7 +2,7 @@ import { Suspense } from "react"
 
 function Checkout() {
   return (
-    <Suspense>first</Suspense>
+    <Suspense>Checkout Page</Suspense>
   )
 }
 

@@ -2,7 +2,7 @@ import { Suspense } from "react"
 
 function UserOrder() {
   return (
-    <Suspense>first</Suspense>
+    <Suspense>User Order Page</Suspense>
   )
 }
 

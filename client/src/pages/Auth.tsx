@@ -2,7 +2,7 @@ import { Suspense } from "react"
 
 function Auth() {
   return (
-    <Suspense>first</Suspense>
+    <Suspense>Auth Page</Suspense>
   )
 }
 

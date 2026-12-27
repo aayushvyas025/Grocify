@@ -2,7 +2,7 @@ import { Suspense } from "react"
 
 function NotFound() {
   return (
-    <Suspense>first</Suspense>
+    <Suspense>Not Found Page</Suspense>
   )
 }
 

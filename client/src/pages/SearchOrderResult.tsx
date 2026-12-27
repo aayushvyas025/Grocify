@@ -2,7 +2,7 @@ import { Suspense } from "react"
 
 function SearchOrderResult() {
   return (
-    <Suspense>first</Suspense>
+    <Suspense>Search Order Result</Suspense>
   )
 }
 
