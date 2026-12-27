@@ -17,6 +17,8 @@ function Auth() {
   });
   const [loading, setLoading] = useState(false);
 
+  const handleFormStateChange = (state: AuthState) => setFormState(state);
+
   const handleFormSubmit = (e: React.SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
     setLoading(true);
@@ -25,7 +27,7 @@ function Auth() {
   };
   return (
     <Suspense>
-      <AuthLayout state={formState}>
+      <AuthLayout state={formState} handleFormStateChange={handleFormStateChange}>
         <AuthForm />
       </AuthLayout>
     </Suspense>

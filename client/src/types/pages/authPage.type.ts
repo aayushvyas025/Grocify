@@ -10,5 +10,6 @@ export type AuthFormData = {
 
 export type AuthLayoutProps = {
   children: ReactElement;
-  state:string
+  state:string;
+  handleFormStateChange:(state:AuthState) => void
 };
