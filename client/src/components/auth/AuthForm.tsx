@@ -17,7 +17,7 @@ function AuthForm() {
   });
   const [loading, setLoading] = useState(false);
 
-  const handleFormSubmit = (e: React.SubmitEvent) => {
+  const handleFormSubmit = (e: React.SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
     setLoading(true);
     setFormData({ name: "", email: "", password: "" });

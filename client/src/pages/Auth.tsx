@@ -1,9 +1,15 @@
-import { Suspense } from "react"
+import AuthForm from "@/components/auth/AuthForm";
+import AuthLayout from "@/components/auth/AuthLayout";
+import { Suspense } from "react";
 
 function Auth() {
   return (
-    <Suspense>Auth Page</Suspense>
-  )
+    <Suspense>
+      <AuthLayout>
+        <AuthForm />
+      </AuthLayout>
+    </Suspense>
+  );
 }
 
-export default Auth
+export default Auth;
