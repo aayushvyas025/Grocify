@@ -17,7 +17,7 @@ function AuthInput({
     >
       {label}
       <div className="relative">
-        <Icon className="absolute left-3.5 top-1/2 -translate-y-1/2 size-4 text-app-text-light" />
+        <Icon className="absolute left-3.5 top-1/2 -translate-y-1/2 size-5 text-app-text-light" />
         <input
           id={label.toLocaleLowerCase()}
           type={type}

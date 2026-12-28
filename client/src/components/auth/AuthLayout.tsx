@@ -3,11 +3,7 @@ import type { AuthLayoutProps } from "@/types/pages/authPage.type";
 import { Link } from "react-router-dom";
 import GrocifyLogo from "../helper/GrocifyLogo";
 
-function AuthLayout({
-  children,
-  state,
-  handleAuthState
-}: AuthLayoutProps) {
+function AuthLayout({ children, state, handleAuthState }: AuthLayoutProps) {
   return (
     <div className="min-h-screen flex">
       {/* Left Side */}
@@ -32,16 +28,8 @@ function AuthLayout({
         <div className="w-full max-w-md">
           {/* Form Header */}
           <div className="text-center mb-8">
-            <Link
-              to={"/"}
-              className="inline-flex items-center gap-1 mb-6 group"
-            >
-              <GrocifyLogo style="size-10 sm:size-11 lg:size-12 shrink-0 [stroke:url(#grocify-gradient)] transition-transform duration-300  group-hover:scale-110" />
-              <img
-                src={assets.logo_two}
-                alt="Grocify"
-                className="w-28 sm:w-32 lg:w-36 h-auto object-contain"
-              />
+            <Link to={"/"} className="inline-flex items-center mb-6">
+              <GrocifyLogo style="w-24 sm:w-28 md:w-36 lg:w-44 xl:w-52 h-auto object-contain" />
             </Link>
             <h1 className="text-2xl font-semibold text-app-green">
               {state === "login" ? "Sign in to your" : "Sign up for an"} account
@@ -56,9 +44,9 @@ function AuthLayout({
               </button>
             </p>
           </div>
+          {/* Auth Form */}
+          {children}
         </div>
-        {/* Auth Form */}
-        {children}
       </div>
     </div>
   );

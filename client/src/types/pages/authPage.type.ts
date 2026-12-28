@@ -26,8 +26,7 @@ export type AuthFormProps = {
   state: AuthState;
   formData: AuthFormData;
   setFormData:Dispatch<SetStateAction<AuthFormData>>
-  onSubmit: SubmitEventHandler<HTMLFormElement>;
-  handleAuthState: () => void;
+  onSubmit: SubmitEventHandler<HTMLFormElement>
 };
 
 export type AuthInputProps = {
