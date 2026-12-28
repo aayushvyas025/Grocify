@@ -6,7 +6,7 @@ import GrocifyLogo from "../helper/GrocifyLogo";
 function AuthLayout({
   children,
   state,
-  handleFormStateChange,
+  handleAuthState
 }: AuthLayoutProps) {
   return (
     <div className="min-h-screen flex">
@@ -44,17 +44,13 @@ function AuthLayout({
               />
             </Link>
             <h1 className="text-2xl font-semibold text-app-green">
-              {state === "login" ? "Sign in to your" : "Signup for an"} account
+              {state === "login" ? "Sign in to your" : "Sign up for an"} account
             </h1>
             <p>
               {state === "login" ? "Don't have " : "Already have"} an account ?
               <button
                 className="text-orange-500 ml-1"
-                onClick={() =>
-                  handleFormStateChange(
-                    state === "login" ? "register" : "login",
-                  )
-                }
+                onClick={handleAuthState}
               >
                 {state === "login" ? "Create One" : "Sign-in"}
               </button>

@@ -17,17 +17,25 @@ function Auth() {
   });
   const [loading, setLoading] = useState(false);
 
-  const handleFormStateChange = (state: AuthState) => setFormState(state);
-
   const handleFormSubmit = (e: React.SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
     setLoading(true);
     setFormData({ name: "", email: "", password: "" });
     setTimeout(() => (window.location.href = "/"), 1000);
   };
+
+  const handleAuthState = () => {
+    const nextState = formState === "login" ? "register" : "login";
+    setFormState(nextState);
+    setSearchParams({ state: nextState });
+  };
+
   return (
     <Suspense>
-      <AuthLayout state={formState} handleFormStateChange={handleFormStateChange}>
+      <AuthLayout
+        state={formState} 
+        handleAuthState = {handleAuthState}
+      >
         <AuthForm />
       </AuthLayout>
     </Suspense>
