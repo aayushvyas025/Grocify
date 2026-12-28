@@ -13,3 +13,8 @@ export type AuthLayoutProps = {
   state: string;
   handleAuthState: () => void;
 };
+
+export type AuthFormProps = {
+  state: AuthState;
+  formData: AuthFormData;
+};
