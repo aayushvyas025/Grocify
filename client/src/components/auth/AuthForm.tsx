@@ -1,8 +1,10 @@
 import type { AuthFormProps } from "@/types/pages/authPage.type";
 import AuthInput from "../helper/AuthInput";
-import { Mail, UserIcon } from "lucide-react";
+import { Loader2Icon, LockIcon, Mail, UserIcon } from "lucide-react";
 
 function AuthForm({ state, formData, setFormData, onSubmit }: AuthFormProps) {
+  const loading = false;
+
   return (
     <form onSubmit={onSubmit} className="space-y-5" noValidate>
       {state === "register" && (
@@ -29,7 +31,20 @@ function AuthForm({ state, formData, setFormData, onSubmit }: AuthFormProps) {
         type="password"
         label="Password"
         value={formData.password ?? ""}
+        onChange={(e) => setFormData({ ...formData, password: e.target.value })}
+        required={true}
+        placeholder="********"
+        icon={LockIcon}
       />
+      <button type="submit" className="flex-center bg-green-950 text-white rounded-xl hover:bg-green-900 transition-colors py-3 flex gap-2 justify-center w-full mt-5 disabled:opacity-50">
+        {loading && (
+          <>
+            <Loader2Icon className="animate-spin size-6" />
+            <span>Loading...</span>
+          </>
+        )}
+        {state === "login" ? "Sign In" : "Sign Up"}
+      </button>
     </form>
   );
 }
