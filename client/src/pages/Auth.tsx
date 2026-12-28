@@ -37,6 +37,7 @@ function Auth() {
           state={formState}
           formData={formData}
           onSubmit={handleFormSubmit}
+          setFormData={setFormData}
           handleAuthState={handleAuthState}
         />
       </AuthLayout>

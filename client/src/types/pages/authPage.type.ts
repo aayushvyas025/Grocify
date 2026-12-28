@@ -2,8 +2,10 @@ import type { LucideIcon } from "lucide-react";
 import type {
   ReactElement,
   SubmitEventHandler,
-  HTMLElementType,
   ChangeEvent,
+  SetStateAction,
+  Dispatch,
+  HTMLInputTypeAttribute,
 } from "react";
 
 export type AuthState = "login" | "register";
@@ -23,14 +25,15 @@ export type AuthLayoutProps = {
 export type AuthFormProps = {
   state: AuthState;
   formData: AuthFormData;
+  setFormData:Dispatch<SetStateAction<AuthFormData>>
   onSubmit: SubmitEventHandler<HTMLFormElement>;
   handleAuthState: () => void;
 };
 
 export type AuthInputProps = {
-  type: HTMLElementType;
+  type:HTMLInputTypeAttribute;
   label: string;
-  value: string;
+  value: string ;
   onChange: (event: ChangeEvent<HTMLInputElement>) => void;
   required?: boolean;
   placeholder?: string;
