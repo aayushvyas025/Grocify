@@ -33,7 +33,12 @@ function Auth() {
   return (
     <Suspense>
       <AuthLayout state={formState} handleAuthState={handleAuthState}>
-        <AuthForm state={formState} formData={formData} />
+        <AuthForm
+          state={formState}
+          formData={formData}
+          onSubmit={handleFormSubmit}
+          handleAuthState={handleAuthState}
+        />
       </AuthLayout>
     </Suspense>
   );
