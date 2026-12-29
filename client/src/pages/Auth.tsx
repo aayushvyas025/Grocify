@@ -38,6 +38,7 @@ function Auth() {
           formData={formData}
           onSubmit={handleFormSubmit}
           setFormData={setFormData}
+          loading={loading}
         />
       </AuthLayout>
     </Suspense>

@@ -1,4 +1,4 @@
-import { assets, heroSectionData } from "@/constants/content";
+import {  heroSectionData } from "@/constants/content";
 import type { AuthLayoutProps } from "@/types/pages/authPage.type";
 import { Link } from "react-router-dom";
 import GrocifyLogo from "../helper/GrocifyLogo";
@@ -40,7 +40,7 @@ function AuthLayout({ children, state, handleAuthState }: AuthLayoutProps) {
                 className="text-orange-500 ml-1"
                 onClick={handleAuthState}
               >
-                {state === "login" ? "Create One" : "Sign-in"}
+                {state === "login" ? "Create One" : "Sign in"}
               </button>
             </p>
           </div>
