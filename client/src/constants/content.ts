@@ -68,6 +68,13 @@ export const appPromoBannerData = {
     "Download the Grocify app for exclusive deals, real-time tracking, and the freshest selection delivered right to your door.",
 };
 
+ export const navLinks = [
+    {id:1, title:'Home', route:'/', style:'text-slate-600'},
+    {id:2, title:'Products', route:'/products', style:'text-slate-600'}, 
+    {id:3, title:'Deals', route:'/deals', style:'text-app-orange'},
+
+  ]
+
 export const footerData = {
   brand: {
     name: "Grocify",

@@ -1,6 +1,7 @@
 import { assets } from "@/constants/content";
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
+import NavLink from "../helper/NavLink";
 
 function Navbar() {
   const user: any = {
@@ -27,6 +28,10 @@ function Navbar() {
     className="h-auto w-24 object-contain sm:w-28 md:w-30 lg:w-32"
   />
 </Link>
+  <div className="w-full flex items-center justify-end gap-4 lg:gap-10">
+    {/* Desktop - Nav links  */} 
+    <NavLink />
+  </div>
     </div>
   </nav>;
 }
