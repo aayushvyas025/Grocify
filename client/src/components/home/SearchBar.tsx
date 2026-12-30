@@ -1,6 +1,7 @@
 import { SearchIcon } from "lucide-react";
+import type { SearchBarProps } from "@/types/pages/homePage.type";
 
-function SearchBar({ search, onChange }: SearchBarProps) {
+function SearchBar({ search, handleUserSearch }: SearchBarProps) {
   return (
     <form className="hidden sm:flex flex-1 max-w-sm text-xs sm:text-sm">
       <div className="relative w-full">
@@ -9,7 +10,8 @@ function SearchBar({ search, onChange }: SearchBarProps) {
           type="text"
           placeholder="Search for groceries..."
           value={search}
-          onChange={onChange}
+          onChange={handleUserSearch}
+          className="w-full pl-8 p-2 bg-orange-50 rounded-lg ring ring-app-orange/15 focus:ring-app-orange/30"
         />
       </div>
     </form>
