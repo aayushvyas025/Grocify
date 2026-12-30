@@ -3,9 +3,11 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import NavLink from "../helper/NavLink";
 import SearchBar from "./SearchBar";
+import NavUserActions from "./NavUserActions";
+import type { User } from "@/types/pages/homePage.type";
 
 function Navbar() {
-  const user: any = {
+  const user: User = {
     name: "Aayush Vyas",
     email: "user@example.com",
     isAdmin: true,
@@ -17,7 +19,8 @@ function Navbar() {
   };
 
   const [searchQuery, setSearchQuery] = useState("");
-  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [isCartOpen, setIsCartOpen] = useState(false);
+  const [userMenuOpen, setUserMenuOpen] = useState(false);
   const navigate = useNavigate();
 
   return (
@@ -35,6 +38,13 @@ function Navbar() {
           <SearchBar
             search={searchQuery}
             handleUserSearch={(e) => setSearchQuery(e.target.value)}
+          />
+          <NavUserActions
+            cartCount={cartCount}
+            handleCartDisplay={() => setIsCartOpen(true)}
+            user={user}
+            userMenuOpen={userMenuOpen}
+            handleCloseUserMenu={setUserMenuOpen}
           />
         </div>
       </div>
