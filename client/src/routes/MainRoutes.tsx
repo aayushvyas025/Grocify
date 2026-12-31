@@ -37,7 +37,7 @@ function MainRoutes() {
           }
         >
           <Route path="checkout" element={<CheckoutPage />} />
-          <Route path="order" element={<UserOrderPage />} />
+          <Route path="orders" element={<UserOrderPage />} />
           <Route path="order/:id" element={<OrderTrackingPage />} />
           <Route path="delivery-details" element={<DeliveryDetailsPage />} />
         </Route>

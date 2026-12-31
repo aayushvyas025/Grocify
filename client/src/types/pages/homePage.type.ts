@@ -16,10 +16,10 @@ export type NavUserActionsProps = {
   handleCartDisplay: () => void;
   user: User;
   userMenuOpen:boolean;
-  handleCloseUserMenu:Dispatch<SetStateAction<boolean>>
+  handleUserMenu:Dispatch<SetStateAction<boolean>>
 };
 
 export type UserMenuDropdownProps = {
-    user:User;
+    user:User | null;
     handleCloseMenu:() => void
 }

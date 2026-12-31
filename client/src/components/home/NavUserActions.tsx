@@ -14,7 +14,7 @@ function NavUserActions({
   handleCartDisplay,
   user,
   userMenuOpen,
-  handleCloseUserMenu,
+  handleUserMenu,
 }: NavUserActionsProps) {
   return (
     <div className="flex items-center gap-3">
@@ -37,7 +37,10 @@ function NavUserActions({
             <div className="size-7 rounded-full bg-green-950 text-white flex-center">
               {user.name.charAt(0).toUpperCase()}
             </div>
-            <ChevronDown className="size-4 text-zinc-500" />
+            <ChevronDown
+              className="size-4 text-zinc-500"
+              onClick={() => handleUserMenu(true)}
+            />
           </button>
         ) : (
           <div className="flex-center gap-2">
@@ -50,20 +53,20 @@ function NavUserActions({
             {userMenuOpen ? (
               <XIcon
                 className="md:hidden"
-                onClick={() => handleCloseUserMenu(!userMenuOpen)}
+                onClick={() => handleUserMenu(!userMenuOpen)}
               />
             ) : (
               <MenuIcon
                 className="md:hidden"
-                onClick={() => handleCloseUserMenu(!userMenuOpen)}
+                onClick={() => handleUserMenu(!userMenuOpen)}
               />
             )}
           </div>
         )}
         {userMenuOpen && (
           <UserMenuDropdown
-          user={user}
-            handleCloseMenu={() => handleCloseUserMenu(false)}
+            user={user}
+            handleCloseMenu={() => handleUserMenu(false)}
           />
         )}
       </div>
