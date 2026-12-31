@@ -33,14 +33,14 @@ function NavUserActions({
       {/* User */}
       <div className="relative">
         {user ? (
-          <button className="flex items-center gap-2 p-2">
+          <button
+            className="flex items-center gap-1 p-2"
+            onClick={() => handleUserMenu(true)}
+          >
             <div className="size-7 rounded-full bg-green-950 text-white flex-center">
               {user.name.charAt(0).toUpperCase()}
             </div>
-            <ChevronDown
-              className="size-4 text-zinc-500"
-              onClick={() => handleUserMenu(true)}
-            />
+            <ChevronDown className="size-4 text-zinc-500" />
           </button>
         ) : (
           <div className="flex-center gap-2">
