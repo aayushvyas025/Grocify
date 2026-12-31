@@ -42,7 +42,7 @@ function Navbar() {
           <NavUserActions
             cartCount={cartCount}
             handleCartDisplay={() => setIsCartOpen(true)}
-            // user={user}
+            user={user}
             userMenuOpen={userMenuOpen}
             handleUserMenu={setUserMenuOpen}
           />
