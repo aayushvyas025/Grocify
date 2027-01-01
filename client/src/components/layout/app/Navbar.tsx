@@ -1,10 +1,10 @@
 import { assets } from "@/constants/content";
 import { useState, type SubmitEvent } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import NavLink from "../helper/NavLink";
+import type { User } from "@/types/pages/homePage.type";
+import NavLink from "@/components/helper/NavLink";
 import SearchBar from "./SearchBar";
 import NavUserActions from "./NavUserActions";
-import type { User } from "@/types/pages/homePage.type";
 
 function Navbar() {
   const user: User = {

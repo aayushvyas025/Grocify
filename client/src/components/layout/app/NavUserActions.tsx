@@ -7,7 +7,7 @@ import {
   XIcon,
 } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
-import UserMenuDropdown from "../helper/UserMenuDropdown";
+import UserMenuDropdown from "../../helper/UserMenuDropdown";
 
 function NavUserActions({
   cartCount,

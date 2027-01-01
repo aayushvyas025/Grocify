@@ -1,5 +1,5 @@
-import Banner from "@/components/home/Banner"
-import Navbar from "@/components/home/Navbar"
+import Banner from "@/components/layout/app/Banner"
+import Navbar from "@/components/layout/app/Navbar"
 import { Suspense } from "react"
 import { Outlet } from "react-router-dom"
 
