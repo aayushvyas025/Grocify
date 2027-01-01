@@ -62,13 +62,13 @@ export const heroSectionData = {
     id: 1,
     text: "Shop Now",
     style:
-      "px-7 py-3 text-sm sm:text-base lg:text-lg  bg-orange-400 text-white font-semibold rounded-full hover:bg-orange-500 transition-all flex-center gap-2 active:scale-[0.98]",
+      "px-5 sm:px-6 lg:px-7 py-2.5 sm:py-3 text-xs sm:text-sm lg:text-base bg-orange-400 text-white font-semibold rounded-full hover:bg-orange-500 transition-all flex-center gap-2 active:scale-[0.98]",
   },
   {
     id: 2,
     text: "Browse Categories",
     style:
-      "px-7 py-3 text-sm sm:text-base lg:text-lg  bg-white/10 text-white font-semibold rounded-full hover:bg-white/20 transition-all flex-center gap-2 border border-white/20",
+      "px-5 sm:px-6 lg:px-7 py-2.5 sm:py-3 text-xs sm:text-sm lg:text-base bg-white/10 text-white font-semibold rounded-full hover:bg-white/20 transition-all flex-center gap-2 border border-white/20",
   },
 ]
 };
