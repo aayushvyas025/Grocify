@@ -1,5 +1,6 @@
+import type { SearchBarProps } from "@/types/layout/layout.type";
 import { SearchIcon } from "lucide-react";
-import type { SearchBarProps } from "@/types/pages/homePage.type";
+
 
 function SearchBar({ search, handleUserSearch, handleSubmit }: SearchBarProps) {
   return (

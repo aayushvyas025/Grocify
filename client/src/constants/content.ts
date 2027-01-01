@@ -49,7 +49,7 @@ export const categoriesData = [
 
 export const heroSectionData = {
   description:
-    "Fresh, organic groceries delivered from local farms to your doorstep. Quality you can taste, convenience you deserve.",
+    "Everything your kitchen needs, all in one place. Shop fresh produce and daily essentials without stepping out.",
   hero_image: hero_bg,
   hero_features: [
     { icon: TruckIcon, title: "Free Delivery", desc: "Orders over $20" },

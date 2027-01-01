@@ -1,4 +1,4 @@
-import type { UserMenuDropdownProps } from "@/types/pages/homePage.type";
+import type { UserMenuDropdownProps } from "@/types/layout/layout.type";
 import {
   ArrowUpRightIcon,
   LogOutIcon,
