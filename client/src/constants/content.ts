@@ -1031,3 +1031,7 @@ export const iconsForLeafPad = {
   truck: "https://cdn-icons-png.flaticon.com/512/3097/3097180.png",
   destination: "https://cdn-icons-png.flaticon.com/512/684/684908.png",
 };
+
+ export const  heroSecBtn = [
+    {id:1, text:'Shop Now', style:''}
+  ]

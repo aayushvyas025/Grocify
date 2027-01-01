@@ -1,8 +1,12 @@
 import { assets, heroSectionData } from "@/constants/content";
 import { ArrowRightIcon, LeafIcon } from "lucide-react";
 import { Link } from "react-router-dom";
+import SectionChip from "../helper/SectionChip";
 
 function HeroSection() {
+ export const  heroSecBtn = [
+    {id:1, text:'Shop Now', style:''}
+  ]
   return (
     <section className="relative overflow-hidden min-h-[540px] mb-10 rounded-3xl flex items-center p-2">
       <img
@@ -13,9 +17,11 @@ function HeroSection() {
       <div className="absolute inset-0 bg-linear-to-r from-app-green via-app-green/65 to-transparent" />
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
         <div className="max-w-xl xl:pl-10">
-          <span className="inline-flex items-center gap-1.5 px-4 py-1.5 text-xs font-semibold text-orange-300 bg-orange-300/10 rounded-full mb-5">
-            <LeafIcon className="size-3" /> Farm-Fresh and Organic
-          </span>
+          <SectionChip
+            icon={LeafIcon}
+            style="text-orange-300 bg-orange-300/10"
+            text="Farm-Fresh and Organic"
+          />
           <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-white leading-tight mb-5">
             Freshness for your home,{" "}
             <span className="text-orange-300">every single day</span>.
