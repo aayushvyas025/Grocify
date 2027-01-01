@@ -57,6 +57,20 @@ export const heroSectionData = {
     { icon: ClockIcon, title: "Same Day", desc: "Express delivery" },
     { icon: ShieldCheckIcon, title: "Secure Pay", desc: "Safe checkout" },
   ],
+  links: [
+  {
+    id: 1,
+    text: "Shop Now",
+    style:
+      "px-7 py-3 text-sm sm:text-base lg:text-lg  bg-orange-400 text-white font-semibold rounded-full hover:bg-orange-500 transition-all flex-center gap-2 active:scale-[0.98]",
+  },
+  {
+    id: 2,
+    text: "Browse Categories",
+    style:
+      "px-7 py-3 text-sm sm:text-base lg:text-lg  bg-white/10 text-white font-semibold rounded-full hover:bg-white/20 transition-all flex-center gap-2 border border-white/20",
+  },
+]
 };
 
 export const deliveryPartnerLoginImage =
@@ -68,12 +82,11 @@ export const appPromoBannerData = {
     "Download the Grocify app for exclusive deals, real-time tracking, and the freshest selection delivered right to your door.",
 };
 
- export const navLinks = [
-    {id:1, title:'Home', route:'/', style:'text-slate-600'},
-    {id:2, title:'Products', route:'/products', style:'text-slate-600'}, 
-    {id:3, title:'Deals', route:'/deals', style:'text-app-orange'},
-
-  ]
+export const navLinks = [
+  { id: 1, title: "Home", route: "/", style: "text-slate-600" },
+  { id: 2, title: "Products", route: "/products", style: "text-slate-600" },
+  { id: 3, title: "Deals", route: "/deals", style: "text-app-orange" },
+];
 
 export const footerData = {
   brand: {
@@ -1032,6 +1045,3 @@ export const iconsForLeafPad = {
   destination: "https://cdn-icons-png.flaticon.com/512/684/684908.png",
 };
 
- export const  heroSecBtn = [
-    {id:1, text:'Shop Now', style:''}
-  ]
