@@ -1,9 +1,9 @@
 import { SearchIcon } from "lucide-react";
 import type { SearchBarProps } from "@/types/pages/homePage.type";
 
-function SearchBar({ search, handleUserSearch }: SearchBarProps) {
+function SearchBar({ search, handleUserSearch, handleSubmit }: SearchBarProps) {
   return (
-    <form className="hidden sm:flex flex-1 max-w-sm text-xs sm:text-sm">
+    <form className="hidden sm:flex flex-1 max-w-sm text-xs sm:text-sm" onSubmit={handleSubmit}>
       <div className="relative w-full">
         <SearchIcon className="absolute left-2.5 top-1/2 -translate-y-1/2 size-5 text-zinc-500" />
         <input

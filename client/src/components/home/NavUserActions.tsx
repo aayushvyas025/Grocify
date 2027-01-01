@@ -6,7 +6,7 @@ import {
   UserIcon,
   XIcon,
 } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import UserMenuDropdown from "../helper/UserMenuDropdown";
 
 function NavUserActions({
@@ -16,6 +16,13 @@ function NavUserActions({
   userMenuOpen,
   handleUserMenu,
 }: NavUserActionsProps) {
+  const navigate = useNavigate();
+
+  const handleUserLogout = () => {
+    handleUserMenu(false);
+    navigate(`/`);
+  };
+
   return (
     <div className="flex items-center gap-3">
       {/* Cart */}
@@ -67,6 +74,7 @@ function NavUserActions({
           <UserMenuDropdown
             user={user}
             handleCloseMenu={() => handleUserMenu(false)}
+            handleLogout={handleUserLogout}
           />
         )}
       </div>

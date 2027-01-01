@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 
-function UserMenuDropdown({ user, handleCloseMenu }: UserMenuDropdownProps) {
+function UserMenuDropdown({ user, handleCloseMenu, handleLogout }: UserMenuDropdownProps) {
   return (
     <div className="fixed inset-0 z-40" onClick={handleCloseMenu}>
       <div className="absolute top-20 right-2 mt-2.5 w-56 bg-white rounded-xl shadow-lg border border-app-border py-2 z-50 animate-fade-in">
@@ -55,7 +55,7 @@ function UserMenuDropdown({ user, handleCloseMenu }: UserMenuDropdownProps) {
           )}
           {user && (
             <div className="border-t border-app-border pt-1">
-              <button className="flex items-center gap-3 px-4 py-2.5 text-sm text-app-error hover:bg-red-50 w-full transition-colors">
+              <button className="flex items-center gap-3 px-4 py-2.5 text-sm text-app-error hover:bg-red-50 w-full transition-colors" onClick={handleLogout}>
                 <LogOutIcon size={16} /> Logout
               </button>
             </div>

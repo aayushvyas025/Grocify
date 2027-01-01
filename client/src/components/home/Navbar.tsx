@@ -1,5 +1,5 @@
 import { assets } from "@/constants/content";
-import { useState } from "react";
+import { useState, type SubmitEvent } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import NavLink from "../helper/NavLink";
 import SearchBar from "./SearchBar";
@@ -23,6 +23,17 @@ function Navbar() {
   const [userMenuOpen, setUserMenuOpen] = useState(false);
   const navigate = useNavigate();
 
+  const handleSubmitSearch = (e: SubmitEvent) => {
+    e.preventDefault();
+
+    if (searchQuery.trim()) {
+      {
+        navigate(`/search?q=${encodeURIComponent(searchQuery.trim())}`);
+        setSearchQuery("")
+      }
+    }
+  };
+
   return (
     <nav className="bg-white sticky top-0 z-50 border-b border-app-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 gap-4">
@@ -38,6 +49,7 @@ function Navbar() {
           <SearchBar
             search={searchQuery}
             handleUserSearch={(e) => setSearchQuery(e.target.value)}
+            handleSubmit={handleSubmitSearch}
           />
           <NavUserActions
             cartCount={cartCount}
